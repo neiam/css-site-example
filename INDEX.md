@@ -1,11 +1,18 @@
-# CSS: Demo Site Stuff
+# 🎉 Welcome to the Demo Site!
 
-This is an example use of the Pages functionality backed by a Git Repo
+This is an example of the **Pages** functionality backed by a Git repo — every
+edit you push shows up here. Neat, right?
 
-## This is a Smaller Title
+## What's this all about?
 
-These are additional links to other pages:
+You're looking at a live page rendered straight from Markdown. It's lightweight,
+version-controlled, and surprisingly fun to maintain.
 
-[stuff](STUFF.md)
+## Take a look around
 
-[contact](CONTACT.md)
+- 📦 [Stuff](STUFF.md) — the good stuff lives here
+- ✉️ [Contact](CONTACT.md) — say hello!
+
+---
+
+*Built with Markdown, Git, and a little bit of joy.*

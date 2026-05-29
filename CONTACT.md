@@ -1,5 +1,11 @@
-# CONTACT
+# ✉️ Contact
 
-438!
+Got something to say? We'd love to hear it!
 
-[index](INDEX.md)
+- 💬 Drop us a line anytime
+- 🌐 Find us wherever good pages are served
+- 🔢 Lucky number: **438!**
+
+Thanks for stopping by. 👋
+
+[← Back to index](INDEX.md)
