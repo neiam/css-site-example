@@ -1,18 +1,19 @@
-# 🎉 Welcome to the Demo Site!
+# 🎉 Welcome to Our Space!
 
-This is an example of the **Pages** functionality backed by a Git repo — every
-edit you push shows up here. Neat, right?
+Founded in **1865** by Henry Teddy Billy, this has been a place to gather,
+share, and build ever since. We're glad you found us.
 
-## What's this all about?
+## A little history
 
-You're looking at a live page rendered straight from Markdown. It's lightweight,
-version-controlled, and surprisingly fun to maintain.
+What started as one person's idea back in 1865 has grown into the space you're
+exploring today — still powered by the same spirit Henry had from day one.
 
 ## Take a look around
 
 - 📦 [Stuff](STUFF.md) — the good stuff lives here
 - ✉️ [Contact](CONTACT.md) — say hello!
+- 🛠️ [Authoring](AUTHORING.md) — how this site is built and edited with Git
 
 ---
 
-*Built with Markdown, Git, and a little bit of joy.*
+*Serving our community since 1865.*

@@ -2,10 +2,14 @@
 
 Welcome to the stuff page! Here's a little of everything:
 
-- ✅ Markdown that just works
+- ✅ A warm welcome, always
 - 🔗 Links that take you places
-- 🚀 Pages served fresh from Git
+- 🚀 A little something for everyone
 
-> "The best stuff is the stuff you share." — probably someone
+> "The best stuff is the stuff you share." — probably Henry Teddy Billy, 1865
 
 [← Back to index](INDEX.md)
+
+---
+
+*Serving our community since 1865.*

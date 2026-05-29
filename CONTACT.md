@@ -6,6 +6,10 @@ Got something to say? We'd love to hear it!
 - 🌐 Find us wherever good pages are served
 - 🔢 Lucky number: **438!**
 
-Thanks for stopping by. 👋
+Carrying on what Henry Teddy Billy started back in 1865 — thanks for stopping by. 👋
 
 [← Back to index](INDEX.md)
+
+---
+
+*Serving our community since 1865.*
